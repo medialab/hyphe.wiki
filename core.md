@@ -4,7 +4,7 @@
 
 The Core is the coordinator of the other modules.
 
-It'll make the bridge between UI, [Memory Structure](memory_structure.md) and the [Crawler](crawler.md).
+It'll make the bridge between UI, [Memory Structure](Memory structure) and the [Crawler](crawler).
 
 It's an important piece which can be seen as the corpus maintainer as descibred in previous project versions.
 
@@ -22,7 +22,7 @@ It's an important piece which can be seen as the corpus maintainer as descibred 
 ### LRU & web entity manipulations
 
 The main task of the core will be to manage the URLS coming out crawl tasks.
-The objective is to prepare them to be included into the [Memory Structure](memory_structure.md).
+The objective is to prepare them to be included into the [Memory Structure](Memory structure).
 
 - Objects specifications :
 	- PAGE :
@@ -76,7 +76,7 @@ The objective is to prepare them to be included into the [Memory Structure](memo
 
 The core will manage the communicaiton with user interfaces. This will be done
 through an API. The specification can be found here :
-[User interface API](user_interface_api.md)
+[User interface API](User interface API)
 
 ### Interface to the crawler
 
@@ -96,7 +96,7 @@ All the data the system needs to read/write efficently to run will be stored
 in the memory structure.
 
 The spefications of the interface between the core and the memory structure is
-described here : [Memory Structure Interface](memory_structure_interface.md)
+described here : [Memory Structure Interface](Memory Structure Interface)
 
 ### Maintenance activities
 
@@ -127,9 +127,9 @@ Can a core manage several corpora or should we launch a core by corpus ?
 
 ### Important things missing
 
-qualification
+Qualification
 
-remove a web entity
+Remove a web entity
 
 ## Prototype
 
@@ -157,7 +157,7 @@ The next prototype will use scrapy as a framework. Although scrapy looks like th
   - implement a crawler as a CrawlerSpider
   - implement a PagePipeline to treate page information and send them to the next pipeline : memory structure
   - how to interface properly and efficently the core and memory structure : Thrift or pylucene ?
-  - implement a Memory Structure Pipeline respecting the [interface specification](memory_structure_interface.md). While developping the Thrift connection to the Java Lucene Memory structure it would be nice to develop an other one using [MongoDB pipeline](https://github.com/noplay/scrapy-mongodb)
+  - implement a Memory Structure Pipeline respecting the [interface specification](Memory Structure interface). While developping the Thrift connection to the Java Lucene Memory structure it would be nice to develop an other one using [MongoDB pipeline](https://github.com/noplay/scrapy-mongodb)
 
 
 
