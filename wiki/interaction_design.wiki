@@ -1,0 +1,31 @@
+== functions  ==
+
+[[Functions]]<br> 
+
+== baseline scenario&nbsp;: web cartography  ==
+
+To be defined<br> 
+
+=== qualification  ===
+
+*to be defined
+
+=== contents  ===
+
+*hyperlinks 
+*terms frequencies (link to indexation) 
+*full local copy / archive
+
+=== time  ===
+
+*time of the qualification 
+*different crawling time 
+*time in content (publication time)
+
+== alternate scenario&nbsp;: sitothèque  ==
+
+*In which extend will the corpus builder be compatible with sitothèque needs&nbsp;?
+
+*How to publish a corpus too many users&nbsp;?
+
+The cartography explorer will not be able to handle the load of numerous connections. The project will not address this issue at first steps.

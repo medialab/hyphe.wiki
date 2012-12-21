@@ -1,0 +1,3 @@
+The process of transforming a [[URL]] into a [[LRU]]. A proper term would be the "reversing" of an URL.
+
+It is described in "[[Reverse URLs]]".

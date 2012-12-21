@@ -1,0 +1,52 @@
+= Memory Structure Technical specification =
+
+The Memory Structure is a Java application. It is developed using [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK1.6].
+
+== building ==
+This section explains how to build the software from source.
+
+Prerequisites:
+
+* [https://github.com/medialab/Hypertext-Corpus-Initiative/tree/master/memory_structure the source code]
+* [http://www.oracle.com/technetwork/java/javase/downloads/index.html JDK1.6]
+* [http://maven.apache.org/download.html Maven 2]
+
+To build:
+
+on a command line, type
+<pre>mvn clean install</pre>
+This will compile the sources. It also runs the suite of unit tests. This may fail, which stops the build. If you want to prevent that, type instead
+<pre>mvn -Dmaven.test.skip=true clean install</pre>
+
+The result of either command above is an executable jar called MemoryStructureExecutable.jar that contains all dependencies (so no need anymore to keep a /lib directory next to it).
+
+== running ==
+
+This section describes how to run the Memory Structure.
+
+The following parameters can be passed when starting the program, to influence its behaviour:
+
+<pre>lucene.path : path to the directory where the Lucene index resides; will be created if doesn't exist yet. Default value is a subdirectory /memorystructure.lucene in the user home directory.</pre>
+
+
+The parameters values are obtained in the following way:
+
+* parameter values are read from a file 'memorystructure.properties' in the same directory as the executable JAR file;
+* any values obtained from there may be overridden by including them on the command line to execute the program;
+* for parameters that no value was found for in either the configuration file or the command line, a default value is used
+
+Note that you'll have to copy the file 'memorystructure.properties' to the directory where the jar is, if you want to use it. Otherwise use the command line to specify the parameters.
+
+<br>For example if you have the file memorystructure.properties with the following contents
+<pre>lucene.path=/usr/hci/memorystructure/index</pre>
+and execute the program like this
+<pre>java -jar MemoryStructureExecutable.jar lucene.path=/usr/hci/lucene</pre>
+the location used for the Lucene directory is ''/usr/hci/lucene''.<br>
+
+== javadoc ==
+This section explains how to generate the Javadoc.
+
+on a command line, type
+<pre>mvn javadoc:javadoc</pre>
+
+The result of this is the Javadoc located in target/site/apidocs. The main entry page is index.html.

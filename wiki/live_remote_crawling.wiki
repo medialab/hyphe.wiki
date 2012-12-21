@@ -1,0 +1,2 @@
+*live crawling<br>the URLs candidates found in the outbound links to be submited to researchers for review are asynchronously sent back to UI while crawling.<br>The researchers work on review and qualification while the crawl is still on-going without having to wait for the end of the iteration
+*remote crawling<br>UI&nbsp;and crawlers modules can be hosted on distant machines on a network.

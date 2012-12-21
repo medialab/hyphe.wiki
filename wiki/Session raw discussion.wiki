@@ -1,0 +1,101 @@
+=== Web entities  ===
+
+*limite dans le temps des web entities pose la question de la temporalité 
+*question des alias -> RÉGLÉ À LA FIN
+
+=== Stem  ===
+
+redefinition of stem with&nbsp;: 
+
+*protocol 
+*reversed host (regex . and reverse) 
+*path&nbsp;: max depth 8 should be a not so bad limit (regex /) 
+*NO page level with query and fragment
+
+<br> 
+
+=== memory structure  ===
+
+prefixed stem to build the tree (protocol, reversed host, path) make difference between 
+
+*prout.tf1.fr/tintin 
+*prout.tf1.fr/tintin. 
+*prout.tf1.fr/tintin/ 
+*prout.tf1.fr/tintin? 
+*tf1.fr/prout/tintin
+
+Tokenize&nbsp;: slashes until last one and&nbsp;? all after sharp is considered as a fragment 
+
+A token is unique for a url javascript won't be considered 
+
+*s:http 
+**h:fr 
+***h:tf1 
+****p:tintin 
+*****p:index.php 
+******q:id=milou 
+*******f:album23
+
+A token is stored on hard drive A stem is stored in memory This allow to go back and forth between stem and token 
+
+the token tree is where you put flag to define your web entities 
+
+=== tokenizer  ===
+<pre>if( $url =~ m!^([^:/?#]+):(?://([^/?#]*))?([^?#]*)(?:\?([^#]*))?(?:#(.*))?$! ) {
+    my ( $scheme, $authority, $path, $query, $fragment ) = ( $1, $2, $3, $4, $5 );
+    if( $scheme =~ m!https?! &amp;&amp; $authority =~ m!^(?:([^:]+)(?::([^@]+))?\@)?([^\s:]+)(?::(\d+))?$!) {
+        my ( $user, $pswd, $host, $port ) = ( $1, $2, $3, $4 );
+
+        my $tokens = [
+            "s:$scheme",
+            "t:" . ($port)&nbsp;? $port&nbsp;: 80,
+            map { "h:$_" } reverse split( /\./, $host ),
+            map { "p:$_" } split( /\//, $path ),
+            "q:$query",
+            "f:$fragment"
+        ];
+    }
+}
+</pre> 
+<br> 
+
+=== jtree  ===
+
+*list of web entities 
+*list of URL stem in a web entities 
+*for a given URL stem what is the web entity 
+*all stemmed URL
+
+When crawling&nbsp;: 
+
+*get URL of the current doc 
+**tokenize 
+**stemize&nbsp;: check existence 
+***&nbsp;?insert 
+***web entity id 
+*get URLs pointed 
+**tokenize 
+**stemize&nbsp;: check existence 
+***&nbsp;?insert 
+***web entity id 
+**linkize 
+***insert link stem - stem 
+***check aliases to get web entities 
+***insert web entity - web entity
+
+LUCENE seems to be a good technical choice for prototyping tables 
+
+URL stem -&gt; stem | id Web entity + potential metadata 
+
+URL links to -&gt; stem | stem 
+
+Web Entities -&gt; Web entity | id web entity + stem branches 
+
+Web Entities links to -&gt; web entity | web entity
+
+
+=== level of data ===
+* 0 : archive level (warc/daff)
+* 1 : extraction (full text without markup, links, thumbnail, etc.)
+* 2 : stem
+* 3 : web entity

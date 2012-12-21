@@ -1,0 +1,6 @@
+= Corpus builder =
+== Features to be implemented ==
+* qualification interface generation from [[Web_entity_codebook]]
+
+Reminders : 
+* the UI must freeze web entity manipulation if a crawl task is on-going

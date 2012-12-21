@@ -1,0 +1,2 @@
+The empty LRU prefixes all LRUs, so it is "the web".
+If we see the [[Reverse URLs]] space as a tree, it is the root.

@@ -1,0 +1,74 @@
+The protocol used for communication between UI and Core is&nbsp; [http://json-rpc.org/ JSON&nbsp;RPC ] 
+
+Here is the API of the 20101223 version : 
+
+==== getWebEntities()  ====
+
+get the list of web entities of the corpus 
+
+*params&nbsp;: no params 
+*returns&nbsp;: the corpus as list of web entities 
+*example&nbsp;:
+
+==== declareWebEntity(page_lru,depth)  ====
+
+declare a new web entity from UI. If the web entity already exists the page is added to the existing web entity as a leaf. 
+
+No web entity will be created if the Memory Structure doesn't have any pages whose LRU containes page_lru (a lru_prefixe).
+We don't want to have a web entity without a web page inside it.
+An other to say it is : a LRU_prefixe can be a web entity only if this LRU_prefixe is present in the Memory structure as a prefixe of a longer LRU branch (which necessarly points to a page).
+
+*params&nbsp;: 
+**page_lru&nbsp;: the reverse URL of a Web page 
+**depth&nbsp;: the depth in the reverse URL where the web entity has to be set 
+*returns&nbsp;: the web entity declared
+
+==== getWebEntity(page_lru) ====
+
+Look for the web entity in which the lru belongs.
+If no web entity found, create one from default depth.
+If the web entity already exists the page is added to the existing web entity as a leaf. 
+
+*params&nbsp;: 
+**page_lru&nbsp;: the reverse URL of a Web page 
+*returns&nbsp;: the web entity
+
+==== crawl(lrus)  ====
+
+starts a crawl on the web entity listed as param. One crawler is started by web entities. 
+
+*params&nbsp;: 
+**lrus&nbsp;: liste of web entity identified by their lru 
+*returns&nbsp;: number of current crawlers (included previously started ones).
+
+==== monitorCrawl()  ====
+
+returns information about the actualy crawling activities 
+
+*params&nbsp;: no params 
+*returns&nbsp;: number of crawlers (could be easily much better)
+
+==== WebEntity.setStatus(lru,status)  ====
+
+set the status of a web entity 
+
+*params&nbsp;: 
+**lru: the reverse url of the web entity (= identifier) 
+**status&nbsp;: the new status set as a string 
+*returns&nbsp;: the modified web entity or "not found" if the seb entity isn't known by the corpus
+
+==== WebEntity.getLinksTo(lru)  ====
+
+returns the links found by the crawler in the web entity pointing to other web Entities 
+
+*params&nbsp;: 
+**lru&nbsp;: the reverse url of the web entity (= identifier) 
+*returns&nbsp;: the links of the web entity or "not found" if the seb entity isn't known by the corpus
+
+==== WebEntity.getPages(lru)  ====
+
+returns the pages seen by the system (crawler or UI) included inside the web entity 
+
+*params&nbsp;: 
+**lru&nbsp;: the reverse url of the web entity (= identifier) 
+*returns&nbsp;: the pages included in the web entity or "not found" if the seb entity isn't known by the corpus

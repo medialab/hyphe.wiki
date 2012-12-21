@@ -1,0 +1,29 @@
+We are looking for a senior Java freelance developer to develop the Memory Structure using Java Lucene. 
+This intervention would also spend a specific time on the normative qualification issues related to Library references (Dublin core,OAI-PMH,SRU...)
+
+==Work and deliverable==
+* analyse and evaluate the [[Memory_structure]] specifications
+* analyse and evaluate the [[web entity codebook]] specifications
+* implement Lucene indexes from the previous work done by Jérome Thièvre from INA DL WEB
+* add the OAI-PMH and SRU webservices as memory structure plugins (see specifications below)
+
+== references ==
+
+===OAI-PMH===
+* Specifications : http://www.openarchives.org/OAI/openarchivesprotocol.html
+* Example : http://www.signets-universites.fr/oai/oai2.php?verb=ListRecords&metadataPrefix=oai_dc
+* Java toolkit : OAICat http://www.oclc.org/research/activities/oaicat/
+
+===SRU===
+*Specification : http://www.loc.gov/standards/sru/
+* Example : http://z3950.loc.gov:7090/voyager?version=1.1&operation=searchRetrieve&query=dc.creator%3Dkepel&maximumRecords=20&recordSchema=dc
+* Java Toolkit :
+**OCLC SRW/SRU Open Source http://www.oclc.org/research/activities/srw/ http://code.google.com/p/oclcsrw/
+**CQL-Java http://zing.z3950.org/cql/java/
+**Yaz (C) http://www.indexdata.com/yaz
+
+==estimated amount of work==
+This work estimated as 15 billable days would lead to a first prototype of this memory structure.
+
+==Execution period ==
+December 2011

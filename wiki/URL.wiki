@@ -1,0 +1,2 @@
+The '''URLs''' are the addresses of the web [[pages]]. (Uniform Resource Locator, see http://en.wikipedia.org/wiki/Uniform_Resource_Locator).
+For technical reasons, we often use [[LRUs]] rather than URLs. [[LRUs]] are reverse URLs, sorted from the most generic to the most specific part of the URL.

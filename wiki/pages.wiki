@@ -1,0 +1,2 @@
+In our [[Documentary Model of the Web]], a page is literally what you get from a given [[URL]].
+It contains [[hypertext links]] as well as text content (among other things).
