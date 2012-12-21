@@ -1,6 +1,37 @@
-The database did not find the text of a page that it should have found, named "Working groups" .
+==Use cases, roles (types of users) and workflows : functional analysis==
+* Density Design
+* BNF
+* SP Library
+* INA
+* TIC Migration
+* SP médialab
 
-This is usually caused by following an outdated diff or history link to a page that has been deleted.
+==Methods & researchers implications==
 
-If this is not the case, you may have found a bug in the software.
-Please report this to an [[Special:ListUsers/sysop|administrator]], making note of the URL.
+  This subject will be a common interest in both existing groups Use cases and technical specification
+  Those issues central has to be discussed in all groups and not a specific discussions.
+
+==Technical specifications==
+* Digital Methods
+* Bernhard rieder
+* BNF
+* INA DL WEB
+* WebAtlas
+* Linkfluence
+* Fabien Pfaënder
+* Gephi
+* SP médialab
+
+==Management Stuff==
+* Resources
+* Legal issues
+** BNF
+** INA
+** DDG
+** SP médialab
+
+
+==prototyping group==
+* prototype: what is easy and quick (and shiny) to do
+* develp a common format used for translation between tools
+** SP médialab

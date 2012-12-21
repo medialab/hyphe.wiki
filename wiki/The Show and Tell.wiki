@@ -1,0 +1,42 @@
+== Navicrawler  ==
+
+https://addons.mozilla.org/en-US/firefox/addon/200263/ 
+
+*firefox addon 
+*crawl links in seen pages. A websites is a Host. 
+*To build corpus&nbsp;: 
+** to accept or to reject a website: 3 kind of websites&nbsp;: included / rejected / to be analysed 
+** to tag websites 
+*To crawl&nbsp;: 
+** crawl inside firefox 
+** max depth + crawl distance 
+*To export&nbsp;: in gdf for the graph 
+
+== Digital method Initiative ==
+
+http://movies.issuecrawler.net/ -&gt; google and the politics of tabs 
+
+http://issuecrawler.net 
+
+http://tools.digitalmethods.net 
+
+== Linkscape from Linkfluence ==
+
+crawler: fork from INA crawler 
+
+proprietary engine to index corpus of blogs 
+
+proprietary algorithm to extract post, comments, link, blogroll from blogs 
+
+== Gephi ==
+
+Open source network visualization.  “Photoshop for networks”
+http://gephi.org
+
+== Gexf Explorer and e-diaspora atlas ==
+
+== Density Design lab&nbsp;: Turtle project ==
+
+controversy mapping thourgh RSS agregators and interface to manually create links between information 
+
+Clash&nbsp;: Google fights based on terms frequency analysis of some web pages on topics. Organic Visual Metaphor

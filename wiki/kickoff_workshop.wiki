@@ -1,6 +1,69 @@
-The database did not find the text of a page that it should have found, named "Kickoff workshop" .
+Organized in the médialab Sciences Po the 7th and 8th of October 2010. 
 
-This is usually caused by following an outdated diff or history link to a page that has been deleted.
+Here is the dump of the google doc wrote by many hands during the workshop. 
 
-If this is not the case, you may have found a bug in the software.
-Please report this to an [[Special:ListUsers/sysop|administrator]], making note of the URL.
+
+== Thursday the 7th&nbsp;: Use cases and methods<br>  ==
+
+[[Discussions around the project]] 
+
+[[Partners intentions]] 
+
+[[The Show and Tell]]
+
+[[Working groups]]
+
+== Friday the 8th&nbsp;: Tool session  ==
+
+[[Functions and Interfaces group]]
+
+[[Software architecture group]]
+
+== list of Participants ==
+=== Digital Methods Initiative - Govcom.org===
+* Richard Rogers
+* Erik Borra
+=== Density Design===
+*Paolo Ciuccarelli
+*Donato Ricci
+===BnF dépôt légal  ===
+*Gildas Illien
+*Clément Oury
+===INA DL WEB===
+*Claude Mussou
+*Thomas Drugeon
+*Jérôme Thièvre
+===GEPHI===
+*Sébastien Heymann
+===Webatlas===
+*Franck Ghitalla
+*Alexis Jacomy
+*Fabien Pfaënder
+===Paris 8===
+*Bernhard Rieder
+*Raphaël Velt
+===Twenga===
+*Guillaume Lebourgeois
+===TIC-migration===
+*Mehdi Bourgeois
+*Matthieu Renault
+===ddg===
+*Benjamin Gras
+=== médialab    ===
+*Mathieu Jacomy
+*Paul Girard
+*Tommaso Venturini
+*Andrews Jr Kimbembe
+*Daniele Guido
+===Bib Sciences Po  ===
+*Julien Rault
+*Dinah Galligo
+===GIS SIST ===
+*Marta Severo
+===linkfluence===
+*Camille Maussang
+*Guilhem Fouetillou
+===ISC PIF===
+*Elias Showk    
+===chercheur indépendant===
+*Jean-François Delannoy

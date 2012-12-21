@@ -1,0 +1,48 @@
+Who is doing what?
+
+=Sciences Po médialab=
+* providing the coordination for the project, starting working groups on specific questions (ex. user case scenarios, legal questions, technical questions, design of the interface...)
+* developing a first 'simple' prototype version of the tool
+* redesigning the Navicrawler in a client/server version 
+=INA=
+* exploring how the tool can be connected to the INA archive to see how it can be used to build corpora out of it.
+* participating at the development of a sever-side version of the Navicrawler
+* monitoring research use cases
+=Density Design Lab=
+* helping defining the specification of the tool on the base of the analysis of the users and use case scenario
+* work on the design of visual interfaces
+=Digital Methods Initiative=
+* open up the issuecrawler and other DMI tools
+* reflecting on possible standards for sharing data on web corpus among the different research initiatives
+* reflecting on the exploratory and presentation functions of the tool
+=Linkfluence=
+* providing experience and lessons learnt
+* sharing some technologies
+=Alexis Jacomy=
+* working on the flash visualisation of data
+=Bernard Rieder=
+* helping in building the specifications of the tool
+=Twenga=
+* contributing to the reflection on the problem of extraction and indexing of information
+=UTC=
+* contributing to the conception of the tool
+* providing student work for development of the tool
+=BNF=
+* providing legal expertise
+* promoting the project to to find other international partners and (possibly) sponsors
+* providing international test beds (2012) and tests in the reading rooms of the BNF. Building a special test on French Presidential Election (2012).
+* participating in the second step of development (especially on indexing and data mining)
+* providing experience as librarians and knowledge of use cases
+* providing expertise on the question of preservation and provide 'space' for preserving corpora
+* providing expertise on archival standards (e.g. WARC http://www.digitalpreservation.gov/formats/fdd/fdd000236.shtml)
+* exploring the possibility to connect the tool with the data already archived by the BNF
+=Sciences Po Library=
+* providing expertise on protocols (OAI-PMH, SRU) and metadatas (DC, LOM) to share data with CERIMES http://www.signets-universites.fr/ and Sciences Po Library portal.
+* providing experience and test-beds with Sciences Po students
+=Gephi=
+* providing experience on Exploratory Data Analysis and real-time data handling
+* provide community support through http://forum.gephi.org/ 
+=TIC Migration=
+* providing research use cases with the researchers of the program
+* Discussing / presenting use cases from TIC-Migrations: using tools to help sociologists investigate the web “as usual” (as far as possible). Trying to adapt tools to sociological methodologies brings problems that the reverse doesn’t have (making sociology on the basis of tools). We seek in PEACE the intermediate way.
+
