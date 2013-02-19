@@ -139,6 +139,12 @@ Results can take two forms :
     * _**tag_key**_ : string key
     * _**tag_value**_ : string value
 
+ * **store.set_webentity_tag_values** : Removes all values for a specific namespace:key and replace them with a specific list of tag_values.
+    * _**webentity_id**_ : string id of the webentity
+    * _**tag_namespace**_ : string namespace
+    * _**tag_key**_ : string key
+    * _**tag_values**_ : list of string values
+
 ## Graph networks generation and retrieval
 
  * **store.get_webentities_network_json** : Returns a json representation of the whole network between linked webentities
