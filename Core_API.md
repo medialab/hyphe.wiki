@@ -127,13 +127,18 @@ Results can take two forms :
     * _**webentity_id**_ : string id of the webentity
     * _**startpage_url**_ : string url to remove to the webentity's startpoints
 
- * **store.add_webentity_tag** : Adds a namespace:key=value tag to a specific webentity
+ * **store.add_webentity_tag_value** : Adds a namespace:key=value tag to a specific webentity
     * _**webentity_id**_ : string id of the webentity
     * _**tag_namespace**_ : string namespace (should not contain any ":")
     * _**tag_key**_ : string key (should not contain any "=")
     * _**tag_value**_ : string value
 
- * **store.rm_webentity_tag** : Removes a namespace:key=value tag to a specific webentity if existing.
+ * **store.rm_webentity_tag_key** : Removes all namespace:key tag values to a specific webentity if existing.
+    * _**webentity_id**_ : string id of the webentity
+    * _**tag_namespace**_ : string namespace (should not contain any ":")
+    * _**tag_key**_ : string key (should not contain any "=")
+
+ * **store.rm_webentity_tag_value** : Removes a namespace:key=value tag to a specific webentity if existing.
     * _**webentity_id**_ : string id of the webentity
     * _**tag_namespace**_ : string namespace (should not contain any ":")
     * _**tag_key**_ : string key (should not contain any "=")
