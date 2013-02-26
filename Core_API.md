@@ -129,20 +129,20 @@ Results can take two forms :
 
  * **store.add_webentity_tag** : Adds a namespace:key=value tag to a specific webentity
     * _**webentity_id**_ : string id of the webentity
-    * _**tag_namespace**_ : string namespace
-    * _**tag_key**_ : string key
+    * _**tag_namespace**_ : string namespace (should not contain any ":")
+    * _**tag_key**_ : string key (should not contain any "=")
     * _**tag_value**_ : string value
 
  * **store.rm_webentity_tag** : Removes a namespace:key=value tag to a specific webentity if existing.
     * _**webentity_id**_ : string id of the webentity
-    * _**tag_namespace**_ : string namespace
-    * _**tag_key**_ : string key
+    * _**tag_namespace**_ : string namespace (should not contain any ":")
+    * _**tag_key**_ : string key (should not contain any "=")
     * _**tag_value**_ : string value
 
  * **store.set_webentity_tag_values** : Removes all values for a specific namespace:key and replace them with a specific list of tag_values.
     * _**webentity_id**_ : string id of the webentity
-    * _**tag_namespace**_ : string namespace
-    * _**tag_key**_ : string key
+    * _**tag_namespace**_ : string namespace (should not contain any ":")
+    * _**tag_key**_ : string key (should not contain any "=")
     * _**tag_values**_ : list of string values
 
 ## Graph networks generation and retrieval
