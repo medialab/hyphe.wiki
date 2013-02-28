@@ -83,6 +83,9 @@ Results can take two forms :
  * **store.get_webentity_subwebentities** : returns a list of webentities having LRU prefixes starting with one of the webentity's prefixes
     * _**webentity_id**_ : string id of the webentity
 
+ * **store.get_webentity_parentwebentities** : returns a list of webentities having LRU prefixes starting like one of the webentity's prefixes but shorter
+    * _**webentity_id**_ : string id of the webentity
+
  * **store.get_precision_exceptions** : returns the list of string LRU prefixes defined as precision exceptions
 
  * **store.remove_precision_exceptions** : removes a list of string LRU prefixes from precision exceptions if existing
