@@ -1,0 +1,2513 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gexf xmlns="http://www.gexf.net/1.3" version="1.3" xmlns:viz="http://www.gexf.net/1.3/viz" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.3 http://www.gexf.net/1.3/gexf.xsd">
+  <meta lastmodifieddate="2018-06-13">
+    <creator>Gephi 0.9</creator>
+    <description></description>
+  </meta>
+  <graph defaultedgetype="directed" mode="static">
+    <attributes class="node" mode="static">
+      <attribute id="status" title="status" type="string"></attribute>
+      <attribute id="name" title="name" type="string"></attribute>
+      <attribute id="crawling_status" title="crawling_status" type="string"></attribute>
+      <attribute id="indegree" title="indegree" type="integer"></attribute>
+      <attribute id="tags" title="tags" type="string"></attribute>
+      <attribute id="creation_date" title="creation_date" type="double"></attribute>
+      <attribute id="prefixes" title="prefixes" type="liststring"></attribute>
+      <attribute id="indexing_status" title="indexing_status" type="string"></attribute>
+      <attribute id="crawled" title="crawled" type="boolean"></attribute>
+      <attribute id="last_modification_date" title="last_modification_date" type="double"></attribute>
+      <attribute id="homepage" title="homepage" type="string"></attribute>
+      <attribute id="modularity_class" title="Modularity Class" type="integer">
+        <default>0</default>
+      </attribute>
+    </attributes>
+    <attributes class="edge" mode="static">
+      <attribute id="count" title="count" type="integer"></attribute>
+    </attributes>
+    <nodes>
+      <node id="54" label="Unfccc.int">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Unfccc.int"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="25"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:int|h:unfccc||s:http|h:int|h:unfccc||s:http|h:int|h:unfccc|h:www||s:https|h:int|h:unfccc|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879993227E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="99.99999"></viz:size>
+        <viz:position x="-127.96934" y="-162.77466"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="62" label="Newsecuritybeat.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Newsecuritybeat.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:newsecuritybeat||s:http|h:org|h:newsecuritybeat||s:https|h:org|h:newsecuritybeat|h:www||s:http|h:org|h:newsecuritybeat|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888002592E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="64.052155"></viz:size>
+        <viz:position x="669.28577" y="51.268436"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="85" label="Climateanalytics.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climateanalytics.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:climateanalytics||s:https|h:org|h:climateanalytics||s:http|h:org|h:climateanalytics|h:www||s:https|h:org|h:climateanalytics|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888012639E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="64.052155"></viz:size>
+        <viz:position x="208.12231" y="125.51346"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="101" label="Carbonbrief.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Carbonbrief.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:carbonbrief|h:www||s:http|h:org|h:carbonbrief||s:https|h:org|h:carbonbrief|h:www||s:https|h:org|h:carbonbrief|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479234E12"></attvalue>
+          <attvalue for="homepage" value="https://www.carbonbrief.org"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="56.961018"></viz:size>
+        <viz:position x="495.13644" y="-196.07167"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="16" label="Iiasa.ac.at">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Iiasa.ac.at"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:ac.at|h:iiasa||s:http|h:ac.at|h:iiasa|h:www||s:http|h:ac.at|h:iiasa||s:https|h:ac.at|h:iiasa|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.5288797841E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="53.032375"></viz:size>
+        <viz:position x="795.3513" y="-217.59883"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="72" label="Wikipedia.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Wikipedia.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="5"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:wikipedia||s:http|h:org|h:wikipedia|h:www||s:http|h:org|h:wikipedia||s:https|h:org|h:wikipedia|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880062338E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="53.032375"></viz:size>
+        <viz:position x="-409.34143" y="-316.65207"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="87" label="Development.asia">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Development.asia"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:asia|h:development||s:http|h:asia|h:development||s:https|h:asia|h:development|h:www||s:http|h:asia|h:development|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880138961E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="53.032375"></viz:size>
+        <viz:position x="-833.69025" y="-484.24063"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="103" label="Nature.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Nature.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="8"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:com|h:nature||s:https|h:com|h:nature|h:www||s:https|h:com|h:nature||s:http|h:com|h:nature|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888021804E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="53.032375"></viz:size>
+        <viz:position x="1000.2744" y="-199.87169"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="31" label="Icccad.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Icccad.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="4"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:icccad|h:www||s:http|h:net|h:icccad||s:http|h:net|h:icccad|h:www||s:https|h:net|h:icccad|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879862591E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="48.760227"></viz:size>
+        <viz:position x="-884.55066" y="-963.62634"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="52" label="Germanwatch.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Germanwatch.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="6"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:germanwatch||s:http|h:org|h:germanwatch|h:www||s:http|h:org|h:germanwatch||s:https|h:org|h:germanwatch|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879963671E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="48.760227"></viz:size>
+        <viz:position x="-1015.511" y="-164.84474"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="13" label="Ecologic.eu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Ecologic.eu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:eu|h:ecologic||s:https|h:eu|h:ecologic|h:www||s:http|h:eu|h:ecologic|h:www||s:http|h:eu|h:ecologic|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52887976688E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="44.034767"></viz:size>
+        <viz:position x="-842.91675" y="-160.29811"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="22" label="Unu.edu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Unu.edu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="4"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:edu|h:unu||s:http|h:edu|h:unu||s:https|h:edu|h:unu|h:www||s:http|h:edu|h:unu|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879811883E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="44.034767"></viz:size>
+        <viz:position x="144.69908" y="-26.433231"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="41" label="Loss-And-Damage.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Loss-And-Damage.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="4"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:net|h:loss-and-damage|h:www||s:https|h:net|h:loss-and-damage||s:http|h:net|h:loss-and-damage||s:https|h:net|h:loss-and-damage|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879713312E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="44.034767"></viz:size>
+        <viz:position x="-593.21857" y="-201.74345"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="67" label="Climatepolicyinfohub.eu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climatepolicyinfohub.eu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:eu|h:climatepolicyinfohub||s:http|h:eu|h:climatepolicyinfohub||s:https|h:eu|h:climatepolicyinfohub|h:www||s:http|h:eu|h:climatepolicyinfohub|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880040797E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="44.034767"></viz:size>
+        <viz:position x="-770.84436" y="-84.1634"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="91" label="Trust.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Trust.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="4"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:trust||s:https|h:org|h:trust|h:www||s:http|h:org|h:trust||s:http|h:org|h:trust|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880160481E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="44.034767"></viz:size>
+        <viz:position x="536.7091" y="412.16486"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="26" label="Brown.edu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Brown.edu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:edu|h:brown||s:http|h:edu|h:brown||s:http|h:edu|h:brown|h:www||s:https|h:edu|h:brown|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479171E12"></attvalue>
+          <attvalue for="homepage" value="https://www.brown.edu"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-552.1881" y="-803.6831"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="42" label="Boell.de">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Boell.de"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:de|h:boell|h:www||s:http|h:de|h:boell||s:https|h:de|h:boell||s:https|h:de|h:boell|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479117E12"></attvalue>
+          <attvalue for="homepage" value="http://www.boell.de"></attvalue>
+          <attvalue for="modularity_class" value="3"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-1708.3805" y="12.800554"></viz:position>
+        <viz:color r="251" g="231" b="102"></viz:color>
+      </node>
+      <node id="43" label="Americanprogress.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Americanprogress.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:americanprogress||s:http|h:org|h:americanprogress|h:www||s:https|h:org|h:americanprogress||s:https|h:org|h:americanprogress|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479005E12"></attvalue>
+          <attvalue for="homepage" value="https://www.americanprogress.org"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="120.240036" y="289.19354"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="50" label="Dialogochino.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Dialogochino.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:dialogochino||s:https|h:net|h:dialogochino|h:www||s:http|h:net|h:dialogochino||s:http|h:net|h:dialogochino|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879954848E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-484.73114" y="365.64026"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="60" label="Researchgate.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Researchgate.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="5"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:researchgate||s:http|h:net|h:researchgate||s:https|h:net|h:researchgate|h:www||s:http|h:net|h:researchgate|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880001856E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="1055.0476" y="179.3676"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="69" label="Ox.ac.uk">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Ox.ac.uk"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="4"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:ac.uk|h:ox|h:www||s:https|h:ac.uk|h:ox||s:http|h:ac.uk|h:ox|h:www||s:http|h:ac.uk|h:ox|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880046287E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="623.16504" y="196.04741"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="74" label="Cmcc.it">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Cmcc.it"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:it|h:cmcc|h:www||s:http|h:it|h:cmcc||s:https|h:it|h:cmcc|h:www||s:https|h:it|h:cmcc|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880075491E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="802.01154" y="319.08792"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="78" label="Elsevier.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Elsevier.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:elsevier|h:www||s:https|h:com|h:elsevier||s:http|h:com|h:elsevier|h:www||s:http|h:com|h:elsevier|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880091915E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="2"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-624.5054" y="1717.1893"></viz:position>
+        <viz:color r="249" g="193" b="252"></viz:color>
+      </node>
+      <node id="92" label="Marco-H2020.eu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Marco-H2020.eu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:eu|h:marco-h2020||s:https|h:eu|h:marco-h2020||s:https|h:eu|h:marco-h2020|h:www||s:http|h:eu|h:marco-h2020|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880164468E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-222.28209" y="-574.0319"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="93" label="Preventionweb.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Preventionweb.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:preventionweb||s:http|h:net|h:preventionweb|h:www||s:http|h:net|h:preventionweb||s:https|h:net|h:preventionweb|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888016878E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-700.37775" y="720.1385"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="95" label="Lu.se">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Lu.se"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:se|h:lu|h:www||s:http|h:se|h:lu|h:www||s:http|h:se|h:lu||s:https|h:se|h:lu|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880179156E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="1092.6544" y="-79.00116"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="98" label="Psmag.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Psmag.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:com|h:psmag||s:https|h:com|h:psmag|h:www||s:http|h:com|h:psmag|h:www||s:https|h:com|h:psmag|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880193348E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-363.42737" y="-513.4846"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="104" label="Germanclimatefinance.de">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Germanclimatefinance.de"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:de|h:germanclimatefinance||s:http|h:de|h:germanclimatefinance|h:www||s:https|h:de|h:germanclimatefinance||s:https|h:de|h:germanclimatefinance|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880223797E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="3"></attvalue>
+        </attvalues>
+        <viz:size value="38.671124"></viz:size>
+        <viz:position x="-1463.198" y="23.598642"></viz:position>
+        <viz:color r="251" g="231" b="102"></viz:color>
+      </node>
+      <node id="9" label="Thethirdpole.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Thethirdpole.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:net|h:thethirdpole||s:http|h:net|h:thethirdpole|h:www||s:https|h:net|h:thethirdpole||s:https|h:net|h:thethirdpole|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879747917E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-398.8946" y="208.23558"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="11" label="Ucl.ac.uk">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Ucl.ac.uk"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:ac.uk|h:ucl|h:www||s:http|h:ac.uk|h:ucl||s:https|h:ac.uk|h:ucl||s:http|h:ac.uk|h:ucl|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879757989E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="202.59996" y="607.6175"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="12" label="climatestrategies.Wordpress.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="climatestrategies.Wordpress.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:wordpress|h:climatestrategies|h:www||s:http|h:com|h:wordpress|h:climatestrategies||s:https|h:com|h:wordpress|h:climatestrategies||s:http|h:com|h:wordpress|h:climatestrategies|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879762238E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-154.32187" y="247.39284"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="25" label="Boell.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Boell.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:boell||s:http|h:org|h:boell||s:http|h:org|h:boell|h:www||s:https|h:org|h:boell|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879829369E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="3"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-1798.3949" y="13.245829"></viz:position>
+        <viz:color r="251" g="231" b="102"></viz:color>
+      </node>
+      <node id="30" label="Irpp.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Irpp.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:irpp|h:www||s:http|h:org|h:irpp||s:https|h:org|h:irpp||s:https|h:org|h:irpp|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879851163E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-45.640724" y="173.34065"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="38" label="Phys.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Phys.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:phys||s:https|h:org|h:phys|h:www||s:http|h:org|h:phys||s:http|h:org|h:phys|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879934058E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="1215.8815" y="-165.52138"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="45" label="Unisdr.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Unisdr.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:unisdr|h:www||s:https|h:org|h:unisdr||s:https|h:org|h:unisdr|h:www||s:http|h:org|h:unisdr|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879929461E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-759.8434" y="817.6257"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="59" label="Careclimatechange.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Careclimatechange.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:careclimatechange|h:www||s:http|h:org|h:careclimatechange||s:https|h:org|h:careclimatechange||s:http|h:org|h:careclimatechange|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479295E12"></attvalue>
+          <attvalue for="homepage" value="https://careclimatechange.org"></attvalue>
+          <attvalue for="modularity_class" value="3"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-1574.7039" y="202.99738"></viz:position>
+        <viz:color r="251" g="231" b="102"></viz:color>
+      </node>
+      <node id="63" label="Climatechangenews.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climatechangenews.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:climatechangenews||s:http|h:com|h:climatechangenews||s:http|h:com|h:climatechangenews|h:www||s:https|h:com|h:climatechangenews|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880023555E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="465.37903" y="179.88199"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="66" label="Tandfonline.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Tandfonline.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:tandfonline||s:https|h:com|h:tandfonline|h:www||s:http|h:com|h:tandfonline|h:www||s:http|h:com|h:tandfonline|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880034192E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-18.043285" y="366.63605"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="90" label="Sciencedirect.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Sciencedirect.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:com|h:sciencedirect|h:www||s:https|h:com|h:sciencedirect||s:http|h:com|h:sciencedirect||s:https|h:com|h:sciencedirect|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880152893E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="2"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="-692.9501" y="1701.5707"></viz:position>
+        <viz:color r="249" g="193" b="252"></viz:color>
+      </node>
+      <node id="96" label="Wiley.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Wiley.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:wiley|h:www||s:http|h:com|h:wiley|h:www||s:http|h:com|h:wiley||s:https|h:com|h:wiley|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880181152E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="32.308853"></viz:size>
+        <viz:position x="389.62222" y="-50.95852"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="3" label="Ssrn.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Ssrn.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:ssrn|h:www||s:https|h:com|h:ssrn||s:http|h:com|h:ssrn|h:www||s:http|h:com|h:ssrn|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879718862E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="2"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-540.1319" y="1736.1932"></viz:position>
+        <viz:color r="249" g="193" b="252"></viz:color>
+      </node>
+      <node id="4" label="Acclimatise.uk.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Acclimatise.uk.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:uk.com|h:acclimatise||s:http|h:uk.com|h:acclimatise|h:www||s:http|h:uk.com|h:acclimatise||s:https|h:uk.com|h:acclimatise|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879734519E12"></attvalue>
+          <attvalue for="homepage" value="http://archive.acclimatise.uk.com/home"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-176.26683" y="-793.74426"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="10" label="Climatetracker.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climatetracker.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:climatetracker||s:https|h:org|h:climatetracker|h:www||s:https|h:org|h:climatetracker||s:http|h:org|h:climatetracker|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879753175E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="4"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-67.36412" y="1831.2231"></viz:position>
+        <viz:color r="154" g="229" b="137"></viz:color>
+      </node>
+      <node id="14" label="Weathermatters.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Weathermatters.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:weathermatters|h:www||s:http|h:net|h:weathermatters||s:http|h:net|h:weathermatters|h:www||s:https|h:net|h:weathermatters|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879775719E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="198.42932" y="794.80206"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="15" label="Blogactiv.eu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Blogactiv.eu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:eu|h:blogactiv|h:www||s:https|h:eu|h:blogactiv||s:http|h:eu|h:blogactiv|h:www||s:http|h:eu|h:blogactiv|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479064E12"></attvalue>
+          <attvalue for="homepage" value="https://blogactiv.eu"></attvalue>
+          <attvalue for="modularity_class" value="4"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-16.66599" y="1841.365"></viz:position>
+        <viz:color r="154" g="229" b="137"></viz:color>
+      </node>
+      <node id="17" label="Caribbeanclimate.bz">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Caribbeanclimate.bz"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:bz|h:caribbeanclimate||s:https|h:bz|h:caribbeanclimate||s:https|h:bz|h:caribbeanclimate|h:www||s:http|h:bz|h:caribbeanclimate|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479407E12"></attvalue>
+          <attvalue for="homepage" value="http://www.caribbeanclimate.bz"></attvalue>
+          <attvalue for="modularity_class" value="5"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-1360.3644" y="1341.747"></viz:position>
+        <viz:color r="102" g="233" b="255"></viz:color>
+      </node>
+      <node id="19" label="Iccas.gd">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Iccas.gd"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:gd|h:iccas||s:http|h:gd|h:iccas|h:www||s:https|h:gd|h:iccas|h:www||s:https|h:gd|h:iccas|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879799554E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="5"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-1323.0178" y="1378.092"></viz:position>
+        <viz:color r="102" g="233" b="255"></viz:color>
+      </node>
+      <node id="20" label="Europa.eu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Europa.eu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:eu|h:europa||s:https|h:eu|h:europa|h:www||s:https|h:eu|h:europa||s:http|h:eu|h:europa|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879806138E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="928.94446" y="481.20508"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="21" label="Cop23.com.fj">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Cop23.com.fj"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com.fj|h:cop23|h:www||s:https|h:com.fj|h:cop23||s:http|h:com.fj|h:cop23|h:www||s:http|h:com.fj|h:cop23|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879807076E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="949.1498" y="-393.46616"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="24" label="Iisd.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Iisd.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:iisd||s:https|h:org|h:iisd||s:http|h:org|h:iisd|h:www||s:https|h:org|h:iisd|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879822004E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="7"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="1140.4647" y="1487.0696"></viz:position>
+        <viz:color r="255" g="183" b="194"></viz:color>
+      </node>
+      <node id="27" label="Pacificclimatechange.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Pacificclimatechange.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="3"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:pacificclimatechange||s:https|h:net|h:pacificclimatechange|h:www||s:http|h:net|h:pacificclimatechange||s:http|h:net|h:pacificclimatechange|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879843081E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="6"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="1583.7253" y="1093.3342"></viz:position>
+        <viz:color r="190" g="198" b="220"></viz:color>
+      </node>
+      <node id="29" label="Giz.de">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Giz.de"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:de|h:giz||s:https|h:de|h:giz|h:www||s:https|h:de|h:giz||s:http|h:de|h:giz|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879847409E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-270.33743" y="8.574149"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="34" label="Nab.vu">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Nab.vu"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:vu|h:nab|h:www||s:https|h:vu|h:nab|h:www||s:http|h:vu|h:nab||s:https|h:vu|h:nab|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879873268E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="6"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="1616.8572" y="1052.3904"></viz:position>
+        <viz:color r="190" g="198" b="220"></viz:color>
+      </node>
+      <node id="36" label="Semanticscholar.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Semanticscholar.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:semanticscholar|h:www||s:http|h:org|h:semanticscholar||s:https|h:org|h:semanticscholar||s:https|h:org|h:semanticscholar|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879881426E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="1182.4373" y="-323.3021"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="37" label="Thedailystar.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Thedailystar.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:thedailystar|h:www||s:https|h:net|h:thedailystar||s:http|h:net|h:thedailystar||s:http|h:net|h:thedailystar|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879888977E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-887.50415" y="-1126.2936"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="46" label="Eco-Business.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Eco-Business.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:eco-business|h:www||s:https|h:com|h:eco-business||s:http|h:com|h:eco-business||s:http|h:com|h:eco-business|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879933235E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="599.95764" y="615.4532"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="47" label="Iom.int">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Iom.int"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:int|h:iom||s:http|h:int|h:iom|h:www||s:http|h:int|h:iom||s:https|h:int|h:iom|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879936312E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="1223.6465" y="265.0212"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="49" label="Careinternational.org.uk">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Careinternational.org.uk"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org.uk|h:careinternational||s:http|h:org.uk|h:careinternational|h:www||s:https|h:org.uk|h:careinternational||s:https|h:org.uk|h:careinternational|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888047935E12"></attvalue>
+          <attvalue for="homepage" value="https://www.careinternational.org.uk"></attvalue>
+          <attvalue for="modularity_class" value="3"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-1633.576" y="298.64972"></viz:position>
+        <viz:color r="251" g="231" b="102"></viz:color>
+      </node>
+      <node id="51" label="Climateobserver.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climateobserver.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:climateobserver|h:www||s:http|h:org|h:climateobserver||s:https|h:org|h:climateobserver|h:www||s:https|h:org|h:climateobserver|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879957314E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="18.597742" y="-391.01736"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="53" label="Leeds.ac.uk">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Leeds.ac.uk"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:ac.uk|h:leeds|h:www||s:https|h:ac.uk|h:leeds|h:www||s:https|h:ac.uk|h:leeds||s:http|h:ac.uk|h:leeds|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52887996736E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="597.58655" y="-387.51746"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="55" label="Lse.ac.uk">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Lse.ac.uk"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:ac.uk|h:lse|h:www||s:http|h:ac.uk|h:lse||s:https|h:ac.uk|h:lse||s:https|h:ac.uk|h:lse|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.5288799772E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="877.04626" y="-424.31223"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="56" label="Uzh.ch">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Uzh.ch"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:ch|h:uzh|h:www||s:http|h:ch|h:uzh||s:http|h:ch|h:uzh|h:www||s:https|h:ch|h:uzh|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879981812E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-971.2102" y="-606.4487"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="57" label="Climatenexus.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climatenexus.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:climatenexus|h:www||s:http|h:org|h:climatenexus||s:https|h:org|h:climatenexus|h:www||s:https|h:org|h:climatenexus|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879986893E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-99.32955" y="-374.9139"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="58" label="Wri.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Wri.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:wri||s:https|h:org|h:wri|h:www||s:https|h:org|h:wri||s:http|h:org|h:wri|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879995264E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-191.91745" y="-359.72827"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="70" label="Climatefocus.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climatefocus.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:climatefocus||s:https|h:com|h:climatefocus|h:www||s:http|h:com|h:climatefocus|h:www||s:http|h:com|h:climatefocus|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880053006E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-1021.8195" y="-537.24835"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="71" label="Govt.lc">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Govt.lc"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:lc|h:govt|h:www||s:http|h:lc|h:govt||s:https|h:lc|h:govt|h:www||s:https|h:lc|h:govt|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880147526E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="7"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="1096.8252" y="1515.5656"></viz:position>
+        <viz:color r="255" g="183" b="194"></viz:color>
+      </node>
+      <node id="73" label="Gendercc.net">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Gendercc.net"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:net|h:gendercc||s:https|h:net|h:gendercc|h:www||s:http|h:net|h:gendercc||s:http|h:net|h:gendercc|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880070114E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-52.2739" y="-436.93738"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="77" label="Grist.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Grist.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:grist||s:http|h:org|h:grist|h:www||s:https|h:org|h:grist|h:www||s:http|h:org|h:grist|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880087235E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-324.8542" y="-73.17361"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="79" label="Uio.no">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Uio.no"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:no|h:uio|h:www||s:https|h:no|h:uio|h:www||s:http|h:no|h:uio||s:https|h:no|h:uio|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880101196E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="529.28436" y="-418.3525"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="80" label="Die-Gdi.de">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Die-Gdi.de"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:de|h:die-gdi|h:www||s:http|h:de|h:die-gdi|h:www||s:http|h:de|h:die-gdi||s:https|h:de|h:die-gdi|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888010218E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-556.584" y="-981.2011"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="83" label="Sagepub.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Sagepub.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:sagepub||s:http|h:com|h:sagepub|h:www||s:http|h:com|h:sagepub||s:https|h:com|h:sagepub|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880116998E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="1"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="850.4481" y="128.70753"></viz:position>
+        <viz:color r="82" g="243" b="216"></viz:color>
+      </node>
+      <node id="88" label="Dhakatribune.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Dhakatribune.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:com|h:dhakatribune||s:http|h:com|h:dhakatribune|h:www||s:https|h:com|h:dhakatribune||s:https|h:com|h:dhakatribune|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888014441E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-1020.7931" y="-1044.8241"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="99" label="Eldis.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Eldis.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:eldis||s:http|h:org|h:eldis|h:www||s:https|h:org|h:eldis|h:www||s:http|h:org|h:eldis|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880198671E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-971.2093" y="-1114.6511"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="100" label="Actionaid.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Actionaid.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:actionaid|h:www||s:http|h:org|h:actionaid||s:https|h:org|h:actionaid||s:https|h:org|h:actionaid|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880478908E12"></attvalue>
+          <attvalue for="homepage" value="http://www.actionaid.org/zambia"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="-387.78122" y="-710.4335"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="102" label="Downtoearth.org.in">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Downtoearth.org.in"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org.in|h:downtoearth|h:www||s:https|h:org.in|h:downtoearth|h:www||s:http|h:org.in|h:downtoearth||s:https|h:org.in|h:downtoearth|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880218833E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="0"></attvalue>
+        </attvalues>
+        <viz:size value="24.017384"></viz:size>
+        <viz:position x="25.533943" y="-311.871"></viz:position>
+        <viz:color r="255" g="170" b="153"></viz:color>
+      </node>
+      <node id="6" label="Mitpressjournals.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Mitpressjournals.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:mitpressjournals||s:https|h:org|h:mitpressjournals|h:www||s:http|h:org|h:mitpressjournals||s:http|h:org|h:mitpressjournals|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879731745E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="8"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="416.9302" y="1756.8727"></viz:position>
+        <viz:color r="203" g="207" b="136"></viz:color>
+      </node>
+      <node id="8" label="Ku.dk">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Ku.dk"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:dk|h:ku|h:www||s:http|h:dk|h:ku||s:http|h:dk|h:ku|h:www||s:https|h:dk|h:ku|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879742468E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="9"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="-1599.1782" y="1097.2272"></viz:position>
+        <viz:color r="255" g="193" b="122"></viz:color>
+      </node>
+      <node id="23" label="Adelphi.de">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Adelphi.de"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:de|h:adelphi||s:https|h:de|h:adelphi|h:www||s:https|h:de|h:adelphi||s:http|h:de|h:adelphi|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880478955E12"></attvalue>
+          <attvalue for="homepage" value="https://www.adelphi.de/de"></attvalue>
+          <attvalue for="modularity_class" value="10"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="1497.1292" y="-1209.1453"></viz:position>
+        <viz:color r="245" g="195" b="114"></viz:color>
+      </node>
+      <node id="28" label="Vanuatuindependent.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Vanuatuindependent.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:com|h:vanuatuindependent||s:https|h:com|h:vanuatuindependent|h:www||s:https|h:com|h:vanuatuindependent||s:http|h:com|h:vanuatuindependent|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879844702E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="11"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="567.436" y="1849.3552"></viz:position>
+        <viz:color r="255" g="178" b="231"></viz:color>
+      </node>
+      <node id="32" label="Stakeholderforum.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Stakeholderforum.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:stakeholderforum||s:http|h:org|h:stakeholderforum|h:www||s:https|h:org|h:stakeholderforum||s:https|h:org|h:stakeholderforum|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879864171E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="12"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="248.90213" y="1653.854"></viz:position>
+        <viz:color r="137" g="216" b="209"></viz:color>
+      </node>
+      <node id="33" label="Emeraldinsight.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Emeraldinsight.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:com|h:emeraldinsight|h:www||s:https|h:com|h:emeraldinsight||s:https|h:com|h:emeraldinsight|h:www||s:http|h:com|h:emeraldinsight|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52887986851E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="13"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="1714.0498" y="-942.9845"></viz:position>
+        <viz:color r="255" g="183" b="142"></viz:color>
+      </node>
+      <node id="35" label="Southcentre.int">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Southcentre.int"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677576E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:int|h:southcentre||s:https|h:int|h:southcentre|h:www||s:http|h:int|h:southcentre||s:http|h:int|h:southcentre|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879878237E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="14"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="-1494.7959" y="-1454.4331"></viz:position>
+        <viz:color r="189" g="217" b="255"></viz:color>
+      </node>
+      <node id="39" label="Springer.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Springer.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:springer|h:www||s:https|h:com|h:springer||s:http|h:com|h:springer||s:http|h:com|h:springer|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52887991334E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="15"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="295.0922" y="-1860.7716"></viz:position>
+        <viz:color r="255" g="170" b="192"></viz:color>
+      </node>
+      <node id="40" label="995Thefanpaducah.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="995Thefanpaducah.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:995thefanpaducah|h:www||s:https|h:com|h:995thefanpaducah||s:http|h:com|h:995thefanpaducah|h:www||s:http|h:com|h:995thefanpaducah|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880478863E12"></attvalue>
+          <attvalue for="homepage" value="http://www.995thefanpaducah.com"></attvalue>
+          <attvalue for="modularity_class" value="16"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="-565.2316" y="-1899.1201"></viz:position>
+        <viz:color r="198" g="243" b="117"></viz:color>
+      </node>
+      <node id="44" label="Climatenetwork.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Climatenetwork.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:climatenetwork||s:https|h:org|h:climatenetwork|h:www||s:https|h:org|h:climatenetwork||s:http|h:org|h:climatenetwork|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528879927097E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="17"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="662.1791" y="-1738.5396"></viz:position>
+        <viz:color r="135" g="222" b="167"></viz:color>
+      </node>
+      <node id="48" label="Cigionline.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Cigionline.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:org|h:cigionline||s:http|h:org|h:cigionline||s:http|h:org|h:cigionline|h:www||s:https|h:org|h:cigionline|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880479446E12"></attvalue>
+          <attvalue for="homepage" value="https://www.cigionline.org"></attvalue>
+          <attvalue for="modularity_class" value="18"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="111.2056" y="-1892.106"></viz:position>
+        <viz:color r="189" g="197" b="89"></viz:color>
+      </node>
+      <node id="61" label="Reading.ac.uk">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Reading.ac.uk"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:ac.uk|h:reading|h:www||s:http|h:ac.uk|h:reading||s:https|h:ac.uk|h:reading||s:https|h:ac.uk|h:reading|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.5288800064E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="19"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="478.0409" y="-1807.9077"></viz:position>
+        <viz:color r="255" g="199" b="87"></viz:color>
+      </node>
+      <node id="64" label="Blogger.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Blogger.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="2"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:com|h:blogger||s:https|h:com|h:blogger||s:https|h:com|h:blogger|h:www||s:http|h:com|h:blogger|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880020725E12"></attvalue>
+          <attvalue for="homepage" value="https://www.blogger.com/?tab=wj"></attvalue>
+          <attvalue for="modularity_class" value="20"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="830.0016" y="-1679.9465"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="65" label="Dfat.gov.au">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Dfat.gov.au"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:gov.au|h:dfat||s:https|h:gov.au|h:dfat|h:www||s:http|h:gov.au|h:dfat|h:www||s:https|h:gov.au|h:dfat|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880035096E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="21"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="1314.4181" y="-1374.4504"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="68" label="Nus.edu.sg">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Nus.edu.sg"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:edu.sg|h:nus|h:www||s:https|h:edu.sg|h:nus||s:https|h:edu.sg|h:nus|h:www||s:http|h:edu.sg|h:nus|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880136265E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="22"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="1146.9268" y="-1496.6254"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="75" label="Scroll.in">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Scroll.in"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:in|h:scroll||s:http|h:in|h:scroll||s:http|h:in|h:scroll|h:www||s:https|h:in|h:scroll|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888008791E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="23"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="-297.98596" y="-1920.4697"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="76" label="Uneplive.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Uneplive.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677577E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:uneplive||s:http|h:org|h:uneplive|h:www||s:https|h:org|h:uneplive|h:www||s:https|h:org|h:uneplive|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888008226E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="24"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="825.70667" y="1606.4508"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="81" label="Wur.nl">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Wur.nl"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:nl|h:wur|h:www||s:http|h:nl|h:wur|h:www||s:http|h:nl|h:wur||s:https|h:nl|h:wur|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888010875E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="25"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="285.87335" y="1897.4271"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="82" label="Env.go.jp">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Env.go.jp"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:go.jp|h:env||s:http|h:go.jp|h:env|h:www||s:https|h:go.jp|h:env|h:www||s:https|h:go.jp|h:env|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880119164E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="26"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="985.061" y="-1591.327"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="84" label="Thefinancialexpress.com.bd">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Thefinancialexpress.com.bd"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com.bd|h:thefinancialexpress||s:http|h:com.bd|h:thefinancialexpress||s:http|h:com.bd|h:thefinancialexpress|h:www||s:https|h:com.bd|h:thefinancialexpress|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880134314E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="27"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="-1984.222" y="-650.8808"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="86" label="Unesco.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Unesco.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:unesco|h:www||s:https|h:org|h:unesco||s:http|h:org|h:unesco||s:https|h:org|h:unesco|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880221522E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="28"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="-82.002975" y="-1915.7205"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="89" label="Omlopezcenter.org">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Omlopezcenter.org"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:http|h:org|h:omlopezcenter|h:www||s:http|h:org|h:omlopezcenter||s:https|h:org|h:omlopezcenter|h:www||s:https|h:org|h:omlopezcenter|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880238048E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="29"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="598.5272" y="1637.0382"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="94" label="Fnac.com">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Fnac.com"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:com|h:fnac||s:https|h:com|h:fnac|h:www||s:http|h:com|h:fnac||s:http|h:com|h:fnac|h:www|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.528880170878E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="30"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="781.3011" y="1774.6467"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+      <node id="97" label="Cncd.be">
+        <attvalues>
+          <attvalue for="status" value="IN"></attvalue>
+          <attvalue for="name" value="Cncd.be"></attvalue>
+          <attvalue for="crawling_status" value="FINISHED"></attvalue>
+          <attvalue for="indegree" value="1"></attvalue>
+          <attvalue for="tags" value="[object Object]"></attvalue>
+          <attvalue for="creation_date" value="1.528879677578E12"></attvalue>
+          <attvalue for="prefixes" value="[s:https|h:be|h:cncd|h:www||s:http|h:be|h:cncd|h:www||s:https|h:be|h:cncd||s:http|h:be|h:cncd|]"></attvalue>
+          <attvalue for="indexing_status" value="FINISHED"></attvalue>
+          <attvalue for="crawled" value="true"></attvalue>
+          <attvalue for="last_modification_date" value="1.52888018913E12"></attvalue>
+          <attvalue for="homepage" value="null"></attvalue>
+          <attvalue for="modularity_class" value="31"></attvalue>
+        </attvalues>
+        <viz:size value="4.0"></viz:size>
+        <viz:position x="-1057.552" y="1536.044"></viz:position>
+        <viz:color r="192" g="192" b="192"></viz:color>
+      </node>
+    </nodes>
+    <edges>
+      <edge id="92&gt;4" source="92" target="4">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="3"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="50&gt;9" source="50" target="9">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="15&gt;10" source="15" target="10">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;11" source="85" target="11">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="14&gt;11" source="14" target="11">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="67&gt;13" source="67" target="13">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="21&gt;16" source="21" target="16">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;16" source="62" target="16">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="19&gt;17" source="19" target="17">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="74&gt;20" source="74" target="20">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="6"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="72&gt;22" source="72" target="22">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="4"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="74&gt;22" source="74" target="22">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;22" source="85" target="22">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="71&gt;24" source="71" target="24">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="42&gt;25" source="42" target="25">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="64"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="34&gt;27" source="34" target="27">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="3"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="26&gt;31" source="26" target="31">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="99&gt;31" source="99" target="31">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="87&gt;31" source="87" target="31">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="31&gt;37" source="31" target="37">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="6"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="72&gt;41" source="72" target="41">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;41" source="85" target="41">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="87&gt;41" source="87" target="41">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="104&gt;42" source="104" target="42">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="3"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="25&gt;42" source="25" target="42">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="30&gt;43" source="30" target="43">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="93&gt;45" source="93" target="45">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="4"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="67&gt;52" source="67" target="52">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="104&gt;52" source="104" target="52">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="3"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="41&gt;52" source="41" target="52">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="13&gt;52" source="13" target="52">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="87&gt;52" source="87" target="52">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="101&gt;53" source="101" target="53">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="9&gt;54" source="9" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="12&gt;54" source="12" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="16&gt;54" source="16" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="22&gt;54" source="22" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="26&gt;54" source="26" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="4"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="29&gt;54" source="29" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="30&gt;54" source="30" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="43&gt;54" source="43" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="5"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="50&gt;54" source="50" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="51&gt;54" source="51" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="57&gt;54" source="57" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="58&gt;54" source="58" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;54" source="62" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="67&gt;54" source="67" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="8"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="72&gt;54" source="72" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="4"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="73&gt;54" source="73" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="77&gt;54" source="77" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;54" source="85" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="87&gt;54" source="87" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="7"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="92&gt;54" source="92" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="98&gt;54" source="98" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="101&gt;54" source="101" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="18"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="102&gt;54" source="102" target="54">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="16&gt;55" source="16" target="55">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="87&gt;56" source="87" target="56">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="104&gt;59" source="104" target="59">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="3"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="49&gt;59" source="49" target="59">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="16&gt;60" source="16" target="60">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="74&gt;60" source="74" target="60">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="47&gt;60" source="47" target="60">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;63" source="85" target="63">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="5"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;63" source="62" target="63">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="12&gt;66" source="12" target="66">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;66" source="85" target="66">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="13&gt;67" source="13" target="67">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="91&gt;69" source="91" target="69">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="101&gt;69" source="101" target="69">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="4"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;69" source="62" target="69">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="87&gt;70" source="87" target="70">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="98&gt;72" source="98" target="72">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="92&gt;72" source="92" target="72">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="13&gt;72" source="13" target="72">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="3"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="3&gt;78" source="3" target="78">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="9"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="90&gt;78" source="90" target="78">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="21"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="101&gt;79" source="101" target="79">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="26&gt;80" source="26" target="80">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;83" source="62" target="83">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;85" source="62" target="85">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="31&gt;88" source="31" target="88">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="3"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="78&gt;90" source="78" target="90">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="43&gt;91" source="43" target="91">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;91" source="62" target="91">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="46&gt;91" source="46" target="91">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="50&gt;93" source="50" target="93">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="45&gt;93" source="45" target="93">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="9"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;95" source="62" target="95">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="38&gt;95" source="38" target="95">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;96" source="85" target="96">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="101&gt;96" source="101" target="96">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="98&gt;100" source="98" target="100">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="85&gt;101" source="85" target="101">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="2"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="36&gt;103" source="36" target="103">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="101&gt;103" source="101" target="103">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="38&gt;103" source="38" target="103">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="16&gt;103" source="16" target="103">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="62&gt;103" source="62" target="103">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+      <edge id="95&gt;103" source="95" target="103">
+        <viz:color r="221" g="221" b="221"></viz:color>
+        <attvalues>
+          <attvalue for="count" value="1"></attvalue>
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>
