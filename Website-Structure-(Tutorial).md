@@ -199,5 +199,7 @@ _Screenshot of the Climate Time Machine_
 
 ### Files
 
-* [Nasa Climate menu removed.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoA/files/Nasa%20Climate%20menu%20removed.gexf)
+To download a file, use right-click => Save as... (or similar)
+
 * [Nasa Climate.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoA/files/Nasa%20Climate.gexf)
+* [Nasa Climate menu removed.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoA/files/Nasa%20Climate%20menu%20removed.gexf)
