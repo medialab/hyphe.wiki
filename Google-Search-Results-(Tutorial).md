@@ -167,3 +167,15 @@ _The Google results for the query “climate change” scam, comparing indegree 
 _The actors who cite a lot are not the same as the actors who are well cited._
 
 By comparing the networks of three different Google queries, we realize that not all queries are equal. Contrary to L&D and SCAM, CC failed to capture a coherent discussion space. The query “climate change” is very generic and Google responds with equally generic resources. The more specific queries lead to more defined spaces, even if generic resources still tend to occupy a good percentage of the results. The way Google selects the top 100 results has no reason to delineate a coherent aggregate and if we wanted to systematically track a given topic, we should use another method. Nevertheless it reflects the information provided to internet users. In that sense, the networks depict different spaces with different rules: sometimes the results have inherent hierarchical relations, sometimes they just share a common space (that we hypothesize as a topical aggregate), and sometimes they have no specific relations.
+***
+
+### Files
+
+To download a file, use right-click => Save as... (or similar)
+
+* [Climate Change Loss and Damage - Modularity.csv](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoB/files/Climate%20Change%20Loss%20and%20Damage%20-%20Modularity.csv)
+* [Climate Change Query 100.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoB/files/Climate%20Change%20Query%20100.gexf)
+* [Q100 Climate Change Loss and Damage - modularity.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoB/files/Q100%20Climate%20Change%20Loss%20and%20Damage%20-%20modularity.gexf)
+* [Q100 Climate Change Loss and Damage.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoB/files/Q100%20Climate%20Change%20Loss%20and%20Damage.gexf)
+* [Q100 Climate Change Migration.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoB/files/Q100%20Climate%20Change%20Migration.gexf)
+* [Q100 Climate Change Scam.gexf](https://raw.githubusercontent.com/wiki/medialab/hyphe/medias/tutoB/files/Q100%20Climate%20Change%20Scam.gexf)
