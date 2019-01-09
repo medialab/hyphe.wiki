@@ -22,6 +22,15 @@ Study how the results of different Google queries are hyperlinked. In this case,
 * Crawling all DISCOVERED web entities
 * Looking at a network of web entities
 
+### [[Reference Tutorial 3: Actors and their Ties|Actors-and-their-Ties-(Tutorial)]]
+
+Retrace the network of a series of actors through hyperlinks. In this case, the IPCC author’s institutions.
+
+* Importing a CSV to crawl from a file
+* How to properly set the boundaries of a web entity
+* Detecting crawl issues and fixing start page errors
+* Tagging and advanced use of the Tagging page
+
 ***
 
 _About Hypertext Corpus Initiative_
