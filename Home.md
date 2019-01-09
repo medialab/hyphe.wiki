@@ -1,53 +1,7 @@
 # Welcome to the Hyphe wiki!
 
-These documented examples, from the simplest to the most complex, are all about climate change.
-
-### Website structure
-
-Single site, network of pages.
-
-_Forthcoming_
-
-
-### Google search results
-
-_Forthcoming_
-
-
-### Actors and their ties
-
-_Forthcoming_
-
-
-### Documents and their citations
-
-Hyperlinks are analysed as citations, drawing from an analogy with scientometrics / bibliometrics.
-
-_Forthcoming_
-
-
-### Actors citing documents
-
-_Forthcoming_
-
-
-### Linking activity over time
-
-For certain websites that are strongly structured by dates, such as Wordpress blogs. Break down the linking pattern by years (as different web entities) and study the evolution, ie. which domains are cited at different moments.
-
-_Forthcoming_
-
-
-### Platform
-
-_Forthcoming_
-
-
-### Controversy mapping - alliances/oppositions
-
-Just a word about it.
-
-_Forthcoming_
+## Reference Tutorial 1 - Website structure
+We analyse the structure of https://climate.nasa.gov/
 
 ***
 
