@@ -5,10 +5,22 @@
 The following tutorials have been designed to cover all the basic features of Hyphe. The first tutorials focus more on explaining the elementary notions and techniques in the context of simple, top-down protocols. The last tutorials focus on more elaborate research designs and methodological questions.
 
 ### [[Reference Tutorial 1: Website Structure|Website-Structure-(Tutorial)]]
+
 Analyse the structure of a website, in this case: https://climate.nasa.gov/
 
+* Creating a new corpus
+* Defining and crawling a web entity
+* Looking at the network of pages inside a web entity
+* Looking at the folder structure of the pages of a web entity
+
 ### [[Reference Tutorial 2: Google Search Results|Google-Search-Results-(Tutorial)]]
+
 Study how the results of different Google queries are hyperlinked. In this case, about _climate change_.
+
+* Understanding the different statuses: IN, OUT, UNDECIDED & DISCOVERED
+* Changing the status of one or more web entities
+* Crawling all DISCOVERED web entities
+* Looking at a network of web entities
 
 ***
 
