@@ -143,7 +143,7 @@ Network of the first 100 results of _“climate change” scam_:
 
 For the sake of concision, we will now refer to the query _climate change_ as **CC**, _“climate change” “loss and damage”_ as **L&D**, and _“climate change” scam_ as **SCAM**.
 
-The most obvious difference between these networks is their density: CC is the more sparse, SCAM the densest, and L&D lies in between. It is important to note that in the three cases, some of the web entities are disconnected (they appear as “orbiting” around the central component like the rings around planet Saturn). The denser network have less disconnected web entities and more generally a higher amount of links inside the central component.
+The most obvious difference between these networks is their density: CC is the most sparse, SCAM the densest, and L&D lies in between. It is important to note that in the three cases, some of the web entities are disconnected (they appear as “orbiting” around the central component like the rings around planet Saturn). The denser network have less disconnected web entities and more generally a higher amount of links inside the central component.
 
 **CC**’s central component is mostly composed of mainstream media (BBC, New York Times…), general or climate-focused international institutions (UN, IPCC, UNFCCC…), and american institutions (NASA, FAO…). They are not strongly connected and we find Wikipedia in central position. Most of these websites are from the “surface” of the web: notorious, very visible, and strongly cited (in general, though not in this network). The query captured a very generic set of websites, but failed at capturing the discussion about climate change.
 
