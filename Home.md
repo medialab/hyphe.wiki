@@ -1,7 +1,11 @@
 # Welcome to the Hyphe wiki!
 
-## Reference Tutorial 1 - Website structure
-We analyse the structure of https://climate.nasa.gov/
+## Reference Tutorial
+
+The following tutorials have been designed to cover all the basic features of Hyphe. The first tutorials focus more on explaining the elementary notions and techniques in the context of simple, top-down protocols. The last tutorials focus on more elaborate research designs and methodological questions.
+
+### [[Reference Tutorial 1: Website Structure|Website-Structure-(Tutorial)]]
+Analyse the structure of a website, in this case: https://climate.nasa.gov/
 
 ***
 
