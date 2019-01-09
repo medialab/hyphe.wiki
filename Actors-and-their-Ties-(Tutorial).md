@@ -1,4 +1,5 @@
 Goal: We retrace the network of the IPCC author’s institutions through hyperlinks
+
 Date: 2018-06-18
 
 The **Intergovernmental Panel on Climate Change** (IPCC) is “a scientific and intergovernmental body under the auspices of the United Nations, set up at the request of member governments, dedicated to the task of providing the world with an objective, scientific view of climate change and its political and economic impacts” ([Wikipedia](https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change)). It produces the reports that establish the consensus in the international academic community, and famously won the 2007 Nobel Peace Prize (shared in equal parts with Al Gore).
