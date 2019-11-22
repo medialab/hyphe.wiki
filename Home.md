@@ -2,7 +2,7 @@
 
 ## Info
 
-I plan to get a server for Hyphe. [[What is the recommended specification?|Which-server-specification-for-Hyphe%3F]]
+I plan to get a server for Hyphe. [[What is the recommended specification?|Which-server-specification-for-Hyphe?]]
 
 ## Reference Tutorials
 
