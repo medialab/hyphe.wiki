@@ -1,5 +1,9 @@
 # Welcome to the Hyphe wiki!
 
+## Info
+
+I plan to get a server for Hyphe. [[What is the recommended specification?|Which-server-specification-for-Hyphe]]
+
 ## Reference Tutorials
 
 The following tutorials have been designed to cover all the basic features of Hyphe. The first tutorials focus more on explaining the elementary notions and techniques in the context of simple, top-down protocols. The last tutorials focus on more elaborate research designs and methodological questions.
