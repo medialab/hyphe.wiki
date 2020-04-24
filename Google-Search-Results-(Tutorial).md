@@ -90,7 +90,7 @@ We click on CRAWL so that we can schedule new crawl jobs. Crawling an entity wil
 
 ![LRUs tree example](medias/tutoB/09.png)
 
-Note: we did not specify start pages for these web entities. In such situation Hyphe tries to find one by looking at known pages. This is indicated as “auto start pages” and does not require us to check anything, but note that the crawl may fail if the guessed start pages are invalid. If this happens, we will be informed and have the possibility to fix it and recrawl.
+Note: we did not specify start pages for these web entities. In such situation Hyphe tries to find some by using the prefixes and looking at pages already known because links to them were found earlier (it usually takes the 5 most linked ones). This is indicated as “auto start pages” and does not require us to check anything, but note that the crawl may fail if the guessed start pages are invalid. If this happens, we will be informed and have the possibility to fix it and recrawl.
 
 Once the crawls are achieved, we look again at the network: we see that there are now more web entities IN and we have some links between them. We can check that Google, the web entity containing the results page that we effectively downloaded, is connected to all other web entities, as expected from our protocol.
 
