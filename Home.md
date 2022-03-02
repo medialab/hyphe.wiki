@@ -8,7 +8,7 @@ You consider getting a server for Hyphe; [[what is the recommended specification
 
 The following tutorials have been designed to cover all the basic features of Hyphe. The first tutorials focus more on explaining the elementary notions and techniques in the context of simple, top-down protocols. The last tutorials focus on more elaborate research designs and methodological questions.
 
-See also [these videos about Hyphe](https://www.youtube.com/channel/UCa630YAfmxMbdra20BIW0xA)
+See also [these videos about Hyphe](https://www.youtube.com/watch?v=ZKc0fJ9gdlQ&list=PLQJhL9BD4W1QMaclCM99ijt2RVAEBIg9y)
 
 ### [[Reference Tutorial 1: Website Structure|Website-Structure-(Tutorial)]]
 
